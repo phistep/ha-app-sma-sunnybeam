@@ -1,0 +1,11 @@
+name: SMA Sunny Beam
+slug: sma-sunnybeam
+version: "0.1.0"
+description: Read SMA Sunny Beam solar monitoring data over USB
+startup: application
+boot: manual
+init: false
+arch:
+  - aarch64
+  - amd64
+usb: true
