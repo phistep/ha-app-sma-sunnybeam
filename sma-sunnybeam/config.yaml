@@ -1,6 +1,6 @@
 name: SMA Sunny Beam
 slug: sma-sunnybeam
-version: "0.1.1"
+version: "0.2.0"
 description: Read SMA Sunny Beam solar monitoring data over USB
 startup: application
 boot: manual
@@ -9,3 +9,11 @@ arch:
   - aarch64
   - amd64
 usb: true
+options:
+  verbose: false
+  today: false
+  month: false
+schema:
+  verbose: bool
+  today: bool
+  month: bool
