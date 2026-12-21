@@ -22,3 +22,8 @@ e-total: 86826.95 kWh
 ```
 
 The app will stop afterwards. Just start the app again to get a new reading.
+
+
+## References
+
+Logo is retrieved from [_Wikimedia Commons_](https://commons.wikimedia.org/wiki/File:Logo_SMA.svg) and rendered according to [_Presentation Guide_](https://contributors.home-assistant.io/apps/guides/presentation/#icon-and-logo)
