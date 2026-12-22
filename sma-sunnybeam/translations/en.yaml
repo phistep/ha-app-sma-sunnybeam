@@ -1,0 +1,7 @@
+configuration:
+  log_level:
+    name: "Log Level"
+    description: "How much detail to write to the log."
+  interval:
+    name: "Interval"
+    description: "Time between individual measurements in seconds."

@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0] - 2026-12-22
+
+### Added
+
+- Option to change logging level
+- Option to change polling interval
+
+
 ## [1.0.1] - 2026-12-22
 
 ### Added

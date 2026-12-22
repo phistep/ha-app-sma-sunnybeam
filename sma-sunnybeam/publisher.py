@@ -16,10 +16,10 @@ import time
 import paho.mqtt.client as mqtt
 from sma_sunnybeam import SMASunnyBeam
 
-logging.basicConfig(level=logging.DEBUG)
+logging.basicConfig(level=os.getenv("SMA_LOG_LEVEL", "INFO").upper())
 logger = logging.getLogger("sunnybeam")
 
-INTERVAL = 60
+INTERVAL = float(os.getenv("SMA_INTERVAL", "60.0"))
 PREFIX = "sma/sunnybeam"
 DISCOVERY = "homeassistant"
 

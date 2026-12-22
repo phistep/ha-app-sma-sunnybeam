@@ -1,0 +1,7 @@
+configuration:
+  log_level:
+    name: "Protokoll Stufe"
+    description: "Wie viele Details ins Protokoll geschrieben werden sollen."
+  interval:
+    name: "Interval"
+    description: "Zeit zwischen den einzelnen Messungen in Sekunden."
