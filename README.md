@@ -11,8 +11,23 @@ It exposes three sensors:
 
 
 ## Installation
+
+### Repository
+1. Go to _Configurations_ > _Apps_ > _..._ > _Repositories_ > _Add_ and enter
+   ```
+   https://github.com/phistep/ha-app-sma-sunnybeam
+   ```
+2. Select `SMA Sunny Beam` from the list and install.
+
+There is also the dev repository for experimental versions
+```
+https://github.com/phistep/ha-app-sma-sunnybeam#dev
+```
+
+### Local
 1. [Get access to the local apps folder](https://contributors.home-assistant.io/apps/first-app/#1-get-access-to-the-local-apps-folder)
 2. Upload `sma-sunnybeam-mqtt` to `/local_apps`. When using SSH, configer host `homeassistant` in `~/.ssh/config` and use `./upload.sh`
+3. _Configuration_ > _Apps_ > _..._ > _Check for Updates_. Then `SMA Sunny Beam` should appear at the top of the list.
 
 
 
