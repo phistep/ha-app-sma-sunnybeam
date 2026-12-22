@@ -1,8 +1,7 @@
 name: SMA Sunny Beam
 slug: sma-sunnybeam
-version: "1.1.0.a0"
+version: "1.1.0"
 description: Read SMA Sunny Beam solar monitoring data over USB and publish via MQTT
-stage: experimental
 breaking_versions:
   - "1.0.0"
 

@@ -1,3 +1,2 @@
-- options for logging level, interval
 - build images via github actions
 - publish daily/monthly somehow?
