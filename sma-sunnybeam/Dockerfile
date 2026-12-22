@@ -9,6 +9,7 @@ RUN apk add --no-cache \
     uv \
     git
 
+COPY publisher.py /app/
 RUN uv tool install git+https://github.com/phistep/sma-sunnybeam.git
 
 COPY run.sh /

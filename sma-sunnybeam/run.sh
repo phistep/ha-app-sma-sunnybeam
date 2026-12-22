@@ -1,11 +1,10 @@
 #!/command/with-contenv bashio
 
-bashio::log.info "Starting SMA Sunny Beam"
+bashio::log.info "Starting SMA Sunny Beam (MQTT)"
 
-args=()
-if bashio::config.true 'verbose'; then args+=(--verbose); fi
-if bashio::config.true 'today'; then args+=(--today); fi
-if bashio::config.true 'month'; then args+=(--month); fi
+export MQTT_HOST="$(bashio::services mqtt host)"
+export MQTT_PORT="$(bashio::services mqtt port)"
+export MQTT_USERNAME="$(bashio::services mqtt username)"
+export MQTT_PASSWORD="$(bashio::services mqtt password)"
 
-exec uv tool run --from sma-sunnybeam \
-    sunnybeam "${args[@]}"
+exec uv run --script /app/publisher.py
