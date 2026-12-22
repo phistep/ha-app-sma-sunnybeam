@@ -31,7 +31,7 @@ DEVICE = {
 }
 
 SENSORS = {
-    "power": {
+    "power_ac": {
         "name": "Power",
         "unit": "W",
         "device_class": "power",
